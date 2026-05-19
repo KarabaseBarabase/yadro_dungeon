@@ -1,0 +1,7 @@
+services:
+  dungeon:
+    build: .
+    container_name: dungeon
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./events:/app/events:ro
